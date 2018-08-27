@@ -1,1 +1,2 @@
 - Chrome 70 [WebUSB on Workers](https://github.com/odejesush/webusb-on-workers/blob/master/EXPLAINER.md)
+  - https://www.chromestatus.com/feature/5928209916887040
