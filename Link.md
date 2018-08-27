@@ -1,0 +1,1 @@
+- Chrome 70 [WebUSB on Workers](https://github.com/odejesush/webusb-on-workers/blob/master/EXPLAINER.md)
